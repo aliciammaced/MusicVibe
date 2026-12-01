@@ -1,0 +1,490 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #090410;
+    color: white;
+}
+
+/* CABEÇALHO */
+
+/* CABEÇALHO */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #10051b;
+    border-bottom: 1px solid #7134b5;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #bd70ff;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #c58aff;
+}
+
+.botao-header {
+    background: linear-gradient(90deg, #7134c7, #b04de5);
+    padding: 11px 23px;
+    border-radius: 25px;
+    box-shadow: 0 0 12px #923bd0;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* APRESENTAÇÃO PRINCIPAL */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: radial-gradient(
+        circle,
+        #64228b 0%,
+        #210b35 55%,
+        #090410 100%
+    );
+}
+
+.hero h1 {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 32px;
+    line-height: 1.4;
+}
+
+.botao {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #7134c7, #b04de5);
+    box-shadow: 0 0 18px #a23cff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #c16aff;
+}
+
+/* FRASE DE DESTAQUE */
+.destaque {
+    text-align: center;
+    padding: 25px 15px;
+    background: linear-gradient(
+        90deg,
+        #170921,
+        #35104c,
+        #170921
+    );
+}
+
+.destaque p {
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+/* BANNER MUSICAL */
+.banner {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FUNCIONALIDADES */
+.funcionalidades {
+    padding: 65px 7%;
+    text-align: center;
+    background: radial-gradient(
+        circle at center,
+        #35104d,
+        #10051b 75%
+    );
+}
+
+.funcionalidades h2 {
+    font-size: 25px;
+    margin-bottom: 35px;
+    line-height: 1.5;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 25px 18px;
+    background: linear-gradient(
+        145deg,
+        #211039,
+        #10091e
+    );
+    border: 1px solid #783bb5;
+    border-radius: 12px;
+    box-shadow: 0 0 12px #45136b;
+}
+
+.card h3 {
+    color: #d39aff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ded2e9;
+}
+
+.funcionalidades .subtitulo {
+    margin-top: 65px;
+    margin-bottom: 0;
+}
+
+/* ILUSTRAÇÃO MUSICAL */
+.ilustracao {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+}
+
+.ilustracao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CADASTRO */
+.cadastro {
+    padding: 55px 8%;
+    background: linear-gradient(
+        135deg,
+        #210c36,
+        #551b75,
+        #170820
+    );
+}
+
+.cadastro div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.cadastro h2 {
+    font-size: 25px;
+    max-width: 350px;
+}
+
+/* RODAPÉ */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 7%;
+    background-color: #0b0412;
+    border-top: 1px solid #7134b5;
+}
+
+footer nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer a {
+    font-size: 13px;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header nav {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+
+    .banner {
+        height: 190px;
+    }
+
+    .funcionalidades {
+        padding: 45px 20px;
+    }
+
+    .funcionalidades h2 {
+        font-size: 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ilustracao {
+        height: 230px;
+    }
+
+    .cadastro {
+        padding: 40px 20px;
+    }
+
+    .cadastro div {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    footer nav {
+        justify-content: center;
+    }
+
+    /* GARANTIR LARGURA TOTAL DAS IMAGENS */
+.banner img,
+.ilustracao img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =================================
+   PÁGINA SOBRE - MUSICVIBE
+================================= */
+
+.sobre-page {
+    background: radial-gradient(
+        circle at center,
+        #35104d,
+        #090410 80%
+    );
+}
+
+/* APRESENTAÇÃO */
+.sobre-intro {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.sobre-intro h1 {
+    font-size: 38px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.sobre-intro p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e5d5f5;
+}
+
+/* HISTÓRIA */
+.sobre-historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 10%;
+}
+
+.sobre-texto h2 {
+    color: #d39aff;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: #eee2f8;
+}
+
+.sobre-destaque {
+    text-align: center;
+    padding: 60px 25px;
+    border: 1px solid #9c4be0;
+    border-radius: 20px;
+    background: linear-gradient(
+        145deg,
+        #421363,
+        #180a29
+    );
+    box-shadow: 0 0 25px #7024a5;
+}
+
+.sobre-destaque span {
+    font-size: 65px;
+    color: #d39aff;
+}
+
+.sobre-destaque h3 {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+/* OBJETIVO */
+.sobre-objetivo {
+    text-align: center;
+    padding: 70px 12%;
+    background: radial-gradient(
+        circle,
+        #35104d,
+        transparent 75%
+    );
+}
+
+.sobre-objetivo h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.sobre-objetivo p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #e5d5f5;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+
+    .sobre-intro {
+        padding: 50px 25px;
+    }
+
+    .sobre-intro h1 {
+        font-size: 28px;
+    }
+
+    .sobre-intro p {
+        font-size: 15px;
+    }
+
+    .sobre-historia {
+        grid-template-columns: 1fr;
+        padding: 35px 25px;
+        gap: 25px;
+    }
+
+    .sobre-objetivo {
+        padding: 50px 25px;
+    }
+
+    .sobre-objetivo h2 {
+        font-size: 26px;
+    }
+
+    .sobre-objetivo p {
+        font-size: 15px;
+    }
+}
+
+
+/* CORREÇÃO VISUAL DA PÁGINA SOBRE */
+
+body.sobre-page main {
+    display: block;
+    width: 100%;
+}
+
+body.sobre-page .sobre-intro {
+    display: block;
+    width: 100%;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+body.sobre-page .sobre-intro h1 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+body.sobre-page .sobre-intro p {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+body.sobre-page .sobre-historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 10%;
+}
+
+body.sobre-page .sobre-destaque {
+    display: block;
+    min-height: 200px;
+}
+
+body.sobre-page .sobre-objetivo {
+    display: block;
+    padding: 80px 12%;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    body.sobre-page .sobre-historia {
+        grid-template-columns: 1fr;
+    }
+}
+}
