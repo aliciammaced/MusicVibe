@@ -2876,3 +2876,715 @@ body.meus-projetos-page {
 .acoes-projeto button:hover {
     background: #7024d6;
 }
+
+
+/* TELA 14 - DETALHES DA ATIVIDADE */
+
+body.detalhes-atividade-page {
+    background: linear-gradient(135deg, #090410, #1b0b35, #090410);
+    color: white;
+    padding-bottom: 90px;
+}
+
+.cabecalho-detalhes {
+    background: #10051b;
+    border-bottom: 1px solid #7134b5;
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cabecalho-detalhes .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.cabecalho-detalhes .acoes-cabecalho {
+    display: flex;
+    gap: 22px;
+    font-size: 20px;
+}
+
+.conteudo-detalhes {
+    width: 90%;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+.voltar-detalhes {
+    display: inline-block;
+    color: #d7b5ff;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.conteudo-detalhes h1 {
+    margin-bottom: 8px;
+}
+
+.subtitulo-detalhes {
+    color: #c5b2df;
+    margin-bottom: 30px;
+}
+
+.cartao-detalhes {
+    background: linear-gradient(145deg, #32145d, #1b0b35);
+    border: 1px solid #7134b5;
+    border-radius: 18px;
+    padding: 28px;
+}
+
+.topo-cartao-detalhes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.categoria-detalhes {
+    display: inline-block;
+    background: #43256e;
+    color: #d7b5ff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.topo-cartao-detalhes h2 {
+    margin-top: 12px;
+}
+
+.status-detalhes {
+    background: #43256e;
+    color: #d7b5ff;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.descricao-detalhes {
+    border-top: 1px solid #68449a;
+    border-bottom: 1px solid #68449a;
+    padding: 20px 0;
+    margin-bottom: 25px;
+}
+
+.descricao-detalhes h3 {
+    margin-top: 0;
+}
+
+.descricao-detalhes p {
+    color: #c5b2df;
+}
+
+.informacoes-detalhes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.informacoes-detalhes div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.informacoes-detalhes span {
+    color: #c5b2df;
+    font-size: 13px;
+}
+
+.informacoes-detalhes strong {
+    color: white;
+}
+
+.acoes-detalhes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.acoes-detalhes button {
+    padding: 11px 20px;
+    border-radius: 9px;
+    border: 1px solid #7134b5;
+    background: #7024d6;
+    color: white;
+    cursor: pointer;
+}
+
+.acoes-detalhes button:hover {
+    background: #853ce8;
+}
+
+#excluir-atividade {
+    background: #572044;
+    border-color: #a04478;
+}
+
+#excluir-atividade:hover {
+    background: #77305c;
+}
+
+/* AJUSTE DO MENU INFERIOR - TELA 14 */
+
+.detalhes-atividade-page .navegacao-inferior {
+    padding: 16px 12px;
+    font-size: 15px;
+}
+
+.detalhes-atividade-page .navegacao-inferior span {
+    font-size: 15px;
+}
+
+/* AJUSTES - SESSÃO DE ESTUDO */
+
+.sessao-menu .botao-adicionar {
+    background: #7024d6;
+    color: white;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    text-decoration: none;
+}
+
+.sessao-menu .botao-adicionar:hover {
+    background: #8b45ed;
+}
+
+.voltar-pagina {
+    display: inline-block;
+    color: #d7b5ff;
+    text-decoration: none;
+    margin: 15px 30px 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.voltar-pagina:hover {
+    color: white;
+}.voltar-pagina {
+    display: inline-block;
+    color: #d7b5ff;
+    text-decoration: none;
+    margin: 15px 30px 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.voltar-pagina:hover {
+    color: white;
+}
+
+.voltar-pagina:hover {
+    color: white;
+}
+
+/* BOTÃO VOLTAR - NOVA ATIVIDADE */
+
+body.nova-atividade-page .voltar-pagina {
+    display: inline-block;
+    position: absolute;
+    top: 85px;
+    left: 20px;
+    margin: 0;
+    color: #d7b5ff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+body.nova-atividade-page .voltar-pagina:hover {
+    color: white;
+}
+
+/* BOTÃO VOLTAR - MEUS PROJETOS */
+
+body.meus-projetos-page .voltar-pagina {
+    display: inline-block;
+    position: absolute;
+    top: 85px;
+    left: 20px;
+    margin: 0;
+    color: #d7b5ff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+body.meus-projetos-page .voltar-pagina:hover {
+    color: white;
+}
+
+
+/* TELA 15 - COMUNIDADE */
+
+body.comunidade-page {
+    background: linear-gradient(135deg, #09041c, #160b3b, #09041c);
+    color: white;
+    padding-bottom: 90px;
+}
+
+.cabecalho-comunidade {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 30px;
+    background: #08051f;
+    border-bottom: 1px solid #35216b;
+}
+
+.titulo-comunidade {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.titulo-comunidade h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.titulo-comunidade p {
+    color: #b9acd6;
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+.titulo-comunidade .voltar-pagina {
+    color: white;
+    text-decoration: none;
+    background: #21164e;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.cabecalho-comunidade .acoes-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 20px;
+}
+
+/* ÁREA PRINCIPAL DA COMUNIDADE */
+
+.conteudo-comunidade {
+    width: 94%;
+    max-width: 1200px;
+    margin: 25px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.feed-comunidade {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* CRIAR PUBLICAÇÃO */
+
+.criar-publicacao {
+    background: #21154e;
+    border: 1px solid #39266f;
+    border-radius: 15px;
+    padding: 18px;
+}
+
+.usuario-publicacao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #9b54ed, #5424a5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.usuario-publicacao input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #493477;
+    padding: 12px;
+    color: white;
+    outline: none;
+}
+
+.usuario-publicacao input::placeholder {
+    color: #b9acd6;
+}
+
+.opcoes-publicacao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.opcoes-publicacao button {
+    background: transparent;
+    border: none;
+    color: #c9bce5;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.opcoes-publicacao .botao-publicar {
+    background: #7024d6;
+    color: white;
+    border-radius: 9px;
+    padding: 10px 20px;
+    margin-left: auto;
+}
+
+/* CARTÕES DE PUBLICAÇÃO */
+
+.publicacao {
+    background: #21154e;
+    border: 1px solid #39266f;
+    border-radius: 15px;
+    padding: 18px;
+}
+
+.cabecalho-publicacao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.cabecalho-publicacao strong {
+    font-size: 14px;
+}
+
+.cabecalho-publicacao p {
+    color: #b9acd6;
+    font-size: 12px;
+    margin: 4px 0 0;
+}
+
+.cabecalho-publicacao small {
+    color: #b9acd6;
+    margin-left: auto;
+}
+
+.publicacao > p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.arquivo-publicacao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #302064;
+    border: 1px solid #493477;
+    border-radius: 12px;
+    padding: 12px;
+    max-width: 360px;
+}
+
+.arquivo-publicacao > span {
+    background: #7024d6;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 22px;
+}
+
+.arquivo-publicacao strong {
+    font-size: 12px;
+}
+
+.arquivo-publicacao p {
+    color: #b9acd6;
+    font-size: 11px;
+    margin: 5px 0 0;
+}
+
+.interacoes-publicacao {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+    color: #c9bce5;
+    font-size: 12px;
+}
+
+/* PAINÉIS LATERAIS */
+
+.painel-comunidade {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.painel-alta,
+.painel-eventos {
+    background: #21154e;
+    border: 1px solid #39266f;
+    border-radius: 15px;
+    padding: 18px;
+}
+
+.painel-comunidade h2 {
+    font-size: 16px;
+    margin: 0 0 18px;
+}
+
+.painel-alta > p {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    color: #d8c9f5;
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid #39266f;
+}
+
+.painel-alta small {
+    color: #a99acb;
+    font-size: 10px;
+}
+
+.painel-eventos strong {
+    font-size: 13px;
+}
+
+.painel-eventos p {
+    color: #b9acd6;
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+.painel-comunidade button {
+    background: #7024d6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.painel-comunidade button:hover {
+    background: #8b45ed;
+}
+
+/* RESPONSIVIDADE - COMUNIDADE */
+
+@media (max-width: 800px) {
+    .conteudo-comunidade {
+        grid-template-columns: 1fr;
+    }
+
+    .painel-comunidade {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .cabecalho-comunidade {
+        padding: 15px;
+    }
+
+    .titulo-comunidade p {
+        max-width: 220px;
+    }
+
+    .painel-comunidade {
+        grid-template-columns: 1fr;
+    }
+
+    .opcoes-publicacao {
+        gap: 5px;
+    }
+
+    .interacoes-publicacao {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+}
+
+
+
+/* TELA 16 - CONFIGURAÇÕES DA CONTA */
+
+body.configuracoes-conta-page {
+    background: linear-gradient(135deg, #09041c, #160b3b, #09041c);
+    color: white;
+    padding-bottom: 90px;
+}
+
+.cabecalho-configuracoes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 30px;
+    background: #08051f;
+    border-bottom: 1px solid #35216b;
+}
+
+.cabecalho-configuracoes h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.cabecalho-configuracoes p {
+    color: #b9acd6;
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+.cabecalho-configuracoes .voltar-pagina {
+    color: white;
+    text-decoration: none;
+    background: #21164e;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.acoes-configuracoes {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-left: auto;
+    font-size: 20px;
+}
+
+
+/* ÁREA PRINCIPAL - CONFIGURAÇÕES DA CONTA */
+
+.conteudo-configuracoes {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.grupos-configuracoes {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.grupo-configuracoes {
+    background: #21154e;
+    border: 1px solid #39266f;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.grupo-configuracoes h2 {
+    color: #c9a7ff;
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+.opcao-configuracao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 5px;
+    border-bottom: 1px solid #39266f;
+    color: #e3d9f5;
+    font-size: 13px;
+}
+
+.opcao-configuracao:last-child {
+    border-bottom: none;
+}
+
+
+/* ILUSTRAÇÃO E DESTAQUES */
+
+.ilustracao-configuracoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ilustracao-configuracoes img {
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 0 18px rgba(130, 65, 220, 0.25));
+}
+
+.opcao-excluir {
+    color: #ff6b8a;
+}
+
+.opcao-excluir span:last-child {
+    color: #ff6b8a;
+}
+
+
+/* RESPONSIVIDADE - CONFIGURAÇÕES DA CONTA */
+
+@media (max-width: 800px) {
+    .conteudo-configuracoes {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .ilustracao-configuracoes img {
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 550px) {
+    .cabecalho-configuracoes {
+        padding: 15px;
+    }
+
+    .cabecalho-configuracoes h1 {
+        font-size: 18px;
+    }
+
+    .acoes-configuracoes {
+        gap: 12px;
+        font-size: 16px;
+    }
+
+    .conteudo-configuracoes {
+        width: 94%;
+        margin: 25px auto;
+    }
+}
