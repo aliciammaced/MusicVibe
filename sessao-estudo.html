@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sessão de Estudo - MusicVibe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="sessao-page">
+
+    <header class="sessao-header">
+        <h2>MusicVibe</h2>
+
+        <div class="sessao-header-icons">
+            <span>♧</span>
+            <span>👤</span>
+            <span>☰</span>
+        </div>
+    </header>
+
+    <main class="sessao-container">
+
+        <section class="sessao-card">
+
+            <div class="sessao-titulo">
+                <div class="sessao-icone">♫</div>
+
+                <div>
+                    <h1>Sessão de Estudo</h1>
+                    <p>Grave sua prática e acompanhe sua evolução.</p>
+                </div>
+            </div>
+
+            <form class="sessao-form">
+
+                <label for="peca-musical">Peça Musical</label>
+
+                <select id="peca-musical">
+                    <option value="">Selecione uma peça musical</option>
+                    <option>Sonata ao Luar (L. van Beethoven)</option>
+                    <option>Canon em Ré (Pachelbel)</option>
+                    <option>Outra peça</option>
+                </select>
+
+                <label for="fragmento">Fragmento (opcional)</label>
+
+                <input
+                    type="text"
+                    id="fragmento"
+                    placeholder="Ex.: Compassos 24–38"
+                >
+
+                <div class="sessao-cronometro">
+    <span>◷</span>
+    <strong id="cronometro">00:00:00</strong>
+</div>
+
+                <div class="sessao-controles">
+                    <button type="button" class="sessao-iniciar">
+                        ▶ Iniciar
+                    </button>
+
+                    <button type="button" class="sessao-pausar">
+                        Ⅱ Pausar
+                    </button>
+
+                    <button type="button" class="sessao-encerrar">
+                        ■ Encerrar
+                    </button>
+                </div>
+
+                <label for="observacoes">Observações</label>
+
+                <textarea
+                    id="observacoes"
+                    rows="5"
+                    placeholder="Registre aqui suas observações sobre a sessão de estudo. Você pode anotar dificuldades, ideias, descobertas, melhorias e tudo o que for importante para sua evolução."
+                ></textarea>
+
+                <button type="button" class="sessao-salvar">
+                    ▣ Salvar Sessão
+                </button>
+                <p id="mensagem-sessao"></p>
+
+            </form>
+
+        </section>
+
+        <div class="sessao-ilustracao">
+            <img
+                src="imagens/guitarra.png"
+                alt="Ilustração de uma guitarra"
+            >
+        </div>
+
+    </main>
+
+    <nav class="sessao-menu">
+        <a href="index.html">♫ Início</a>
+        <a href="#">▦ Funcionalidades</a>
+        <a href="sobre.html">ⓘ Sobre</a>
+        <a href="redes-sociais.html">♧ Redes Sociais</a>
+    </nav>
+<script src="sessao-estudo.js"></script>
+</body>
+</html>

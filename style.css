@@ -675,9 +675,1310 @@ body.cadastro-page .cadastro-card {
     body.cadastro-page .cadastro-layout {
         min-height: 600px;
     }
+}
 
     body.cadastro-page .cadastro-ilustracao img {
         width: 100%;
         height: 350px;
     }
+
+
+/* =================================
+   TELA 4 - LOGIN
+================================= */
+
+.login-page {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #170b45, #542b91, #8b50b8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
 }
+
+
+.login-container {
+    width: 95%;
+    max-width: 1250px;
+    min-height: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+
+
+
+.login-card {
+    box-sizing: border-box;
+    flex: 0 0 420px;
+    padding: 45px 40px;
+    background: rgba(230, 215, 255, 0.92);
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+
+.login-card h1 {
+    color: #35145f;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.login-card p {
+    color: #51366f;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #b69bd8;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+.login-card input:focus {
+    border-color: #7134b5;
+    box-shadow: 0 0 5px rgba(113, 52, 181, 0.4);
+}
+
+
+.login-card button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #7134b5, #431477);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    transform: scale(1.03);
+    background: linear-gradient(135deg, #54218f, #32105e);
+}
+
+.login-card .google-button {
+    background: #ffffff;
+    color: #43216d;
+    border: 1px solid #b69bd8;
+}
+
+.login-card .google-button:hover {
+    background: #eee4fa;
+}
+
+
+.login-card a {
+    color: #7134b5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-card a:hover {
+    text-decoration: underline;
+}
+
+.login-card .recuperar-senha {
+    align-self: flex-end;
+    font-size: 13px;
+    margin-top: -8px;
+}
+
+.login-card .criar-conta {
+    margin-top: 25px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+
+
+
+.login-ilustracao {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.login-ilustracao img {
+    display: block;
+    width: 100%;
+    max-width: 430px;
+    max-height: 520px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+body.login-page {
+    background: #542b91 !important;
+}
+
+
+/* =================================
+   TELA 5 - CALENDÁRIO
+================================= */
+
+.calendario-page {
+    min-height: 100vh;
+    margin: 0;
+    padding-bottom: 90px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background: linear-gradient(135deg, #08051f, #18094b, #260c63);
+}
+
+/* CABEÇALHO */
+
+.calendario-header {
+    height: 75px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #08051f;
+    border-bottom: 1px solid rgba(160, 100, 255, 0.2);
+}
+
+.calendario-header h2 {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 20px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.calendario-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.calendario-card {
+    padding: 30px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #29145f, #180b49);
+    border: 1px solid rgba(160, 100, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* TÍTULO */
+
+.calendario-titulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.calendario-icone {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #7134b5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.calendario-titulo h1 {
+    margin: 0 0 6px;
+    font-size: 25px;
+}
+
+.calendario-titulo p {
+    margin: 0;
+    color: #c7b8e8;
+    font-size: 14px;
+}
+
+/* FILTROS */
+
+.calendario-filtros {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 25px;
+}
+
+.calendario-filtros button {
+    padding: 9px 25px;
+    border: none;
+    border-radius: 10px;
+    color: #d7c9f5;
+    background: #211052;
+    cursor: pointer;
+}
+
+.calendario-filtros .ativo {
+    background: #7134b5;
+    color: #ffffff;
+}
+
+/* NAVEGAÇÃO DO MÊS */
+
+.calendario-navegacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.calendario-navegacao h2 {
+    font-size: 18px;
+}
+
+.calendario-navegacao button {
+    border: none;
+    border-radius: 10px;
+    padding: 9px 15px;
+    color: white;
+    background: #35206d;
+    cursor: pointer;
+}
+
+.calendario-navegacao .botao-hoje {
+    background: #432080;
+}
+
+/* DIAS DA SEMANA */
+
+.calendario-dias {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    color: #c8b9e9;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* GRADE DO CALENDÁRIO */
+
+.calendario-grade {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    min-height: 250px;
+    padding: 12px;
+    border: 1px solid rgba(180, 150, 255, 0.15);
+    border-radius: 15px;
+    background: rgba(12, 5, 45, 0.25);
+}
+
+/* ATIVIDADES */
+
+.calendario-card > h3 {
+    font-size: 16px;
+    margin: 25px 0 15px;
+}
+
+.atividades-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* BOTÃO NOVA ATIVIDADE */
+
+.nova-atividade {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    background: linear-gradient(135deg, #7134b5, #431477);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* MENU INFERIOR */
+
+.calendario-menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #08051f;
+    border-top: 1px solid rgba(160, 100, 255, 0.2);
+}
+
+.calendario-menu a {
+    color: #d7c9f5;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .calendario-container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .calendario-card {
+        padding: 18px;
+    }
+
+    .calendario-titulo h1 {
+        font-size: 21px;
+    }
+
+    .calendario-grade {
+        gap: 4px;
+        padding: 6px;
+    }
+
+    .calendario-menu a {
+        font-size: 10px;
+    }
+}
+
+
+/* DIAS DO CALENDÁRIO */
+
+.calendario-grade .dia {
+    min-height: 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 10px;
+    font-size: 13px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.calendario-grade .dia:hover {
+    background: rgba(130, 75, 220, 0.4);
+}
+
+.calendario-grade .outro-mes {
+    color: #766b9b;
+}
+
+.calendario-grade .selecionado {
+    background: #7134b5;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* MARCADORES COLORIDOS */
+
+.ponto {
+    width: 5px;
+    height: 5px;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.ponto.azul {
+    background: #55aaff;
+}
+
+.ponto.verde {
+    background: #42d982;
+}
+
+.ponto.roxo {
+    background: #b76aff;
+}
+
+
+.calendario-grade .dia.selecionado {
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+    justify-self: center;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+
+/* CARTÕES DE ATIVIDADES */
+
+.atividade-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 15px;
+    border-radius: 12px;
+    background: rgba(65, 42, 125, 0.65);
+    border: 1px solid rgba(180, 150, 255, 0.12);
+    transition: 0.2s;
+}
+
+.atividade-item:hover {
+    background: rgba(90, 55, 160, 0.7);
+}
+
+.atividade-ponto {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+.atividade-ponto.roxo {
+    background: #a855f7;
+}
+
+.atividade-ponto.amarelo {
+    background: #f5c542;
+}
+
+.atividade-ponto.verde {
+    background: #35d477;
+}
+
+.atividade-ponto.azul {
+    background: #55aaff;
+}
+
+.atividade-icone {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background: #48258a;
+    color: #d8baff;
+    font-size: 18px;
+}
+
+.atividade-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.atividade-info small {
+    color: #bba7e6;
+    font-size: 11px;
+}
+
+.atividade-info strong {
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.atividade-info p {
+    margin: 0;
+    color: #c6b8e5;
+    font-size: 11px;
+}
+
+.atividade-menu {
+    color: #c6b8e5;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+/* AJUSTE DA LEGENDA DO CALENDÁRIO */
+
+.atividades-conteudo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 180px;
+    gap: 15px;
+    align-items: stretch;
+}
+
+.atividades-lista {
+    min-width: 0;
+}
+
+.legenda-atividades {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    padding: 18px;
+    border-radius: 12px;
+    background: rgba(65, 42, 125, 0.65);
+    border: 1px solid rgba(180, 150, 255, 0.2);
+}
+
+.legenda-atividades div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #d7c9f5;
+    font-size: 12px;
+}
+
+.legenda-ponto {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+.legenda-ponto.roxo {
+    background: #a855f7;
+}
+
+.legenda-ponto.amarelo {
+    background: #f5c542;
+}
+
+.legenda-ponto.verde {
+    background: #35d477;
+}
+
+.legenda-ponto.azul {
+    background: #55aaff;
+}
+
+@media (max-width: 600px) {
+    .atividades-conteudo {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =================================
+   TELA 6 - REDES SOCIAIS
+================================= */
+
+.redes-sociais-page {
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at 20% 30%, rgba(150, 80, 220, 0.25), transparent 45%),
+        radial-gradient(ellipse at 80% 70%, rgba(110, 50, 190, 0.25), transparent 45%),
+        linear-gradient(135deg, #32106d, #542b91, #35106f);
+    display: flex;
+    flex-direction: column;
+}
+
+/* CONTEÚDO CENTRAL */
+
+.redes-sociais-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px 100px;
+}
+
+/* CARTÃO */
+
+.redes-sociais-card {
+    width: 100%;
+    max-width: 360px;
+    padding: 35px 30px;
+    box-sizing: border-box;
+    border-radius: 25px;
+    background: rgba(220, 200, 255, 0.65);
+    box-shadow: 0 12px 35px rgba(20, 5, 50, 0.2);
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.redes-sociais-card h1 {
+    margin: 0 0 8px;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.redes-sociais-card p {
+    margin: 0 0 25px;
+    color: #eee2ff;
+    font-size: 12px;
+}
+
+/* BOTÕES DAS REDES */
+
+.redes-sociais-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.rede-social {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    border-radius: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.rede-social:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.1);
+}
+
+.instagram {
+    background: linear-gradient(135deg, #8e44ad, #54218f);
+}
+
+.youtube {
+    background: #e53935;
+}
+
+.whatsapp {
+    background: #20bd5a;
+}
+
+.rede-social span {
+    font-size: 17px;
+}
+
+/* MENU INFERIOR */
+
+.redes-sociais-menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #08051f;
+    border-top: 1px solid rgba(180, 150, 255, 0.2);
+}
+
+.redes-sociais-menu a {
+    color: #e4d6ff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .redes-sociais-card {
+        max-width: 330px;
+        padding: 30px 22px;
+    }
+
+    .redes-sociais-menu a {
+        font-size: 10px;
+    }
+}
+
+
+/* =================================
+   TELA 7 - MEU PERFIL
+================================= */
+
+.perfil-page {
+    min-height: 100vh;
+    margin: 0;
+    padding-bottom: 85px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background: linear-gradient(135deg, #08051f, #18094b, #260c63);
+}
+
+/* CABEÇALHO */
+
+.perfil-header {
+    height: 70px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #08051f;
+    border-bottom: 1px solid rgba(160, 100, 255, 0.2);
+}
+
+.perfil-header h2 {
+    font-size: 23px;
+}
+
+.perfil-header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 19px;
+}
+
+/* CONTEÚDO */
+
+.perfil-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+/* TÍTULO */
+
+.perfil-titulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.voltar-perfil {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #48218a;
+    font-size: 27px;
+}
+
+.perfil-titulo h1 {
+    margin: 0 0 6px;
+    font-size: 25px;
+}
+
+.perfil-titulo p {
+    margin: 0;
+    color: #c7b8e8;
+    font-size: 13px;
+}
+
+/* IDENTIFICAÇÃO */
+
+.perfil-identificacao {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #35206d, #251052);
+    border: 1px solid rgba(180, 150, 255, 0.15);
+}
+
+.perfil-foto {
+    position: relative;
+    width: 95px;
+    height: 95px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #7950bb;
+    font-size: 48px;
+}
+
+.perfil-foto button {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background: #7134b5;
+    color: white;
+    cursor: pointer;
+}
+
+.perfil-dados h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.perfil-dados h2 span {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background: #7134b5;
+    font-size: 10px;
+}
+
+.perfil-dados p {
+    margin: 7px 0;
+    color: #d2c4ef;
+    font-size: 13px;
+}
+
+/* SOBRE VOCÊ */
+
+.perfil-sobre {
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    background: #241052;
+    border: 1px solid rgba(180, 150, 255, 0.12);
+}
+
+.perfil-secao-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.perfil-secao-titulo h3 {
+    margin: 0;
+    color: #c49aff;
+    font-size: 15px;
+}
+
+.perfil-secao-titulo button {
+    border: none;
+    background: transparent;
+    color: #bd83ff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.perfil-sobre p {
+    margin: 0;
+    color: #e0d6f5;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* INFORMAÇÕES */
+
+.perfil-informacoes {
+    overflow: hidden;
+    border-radius: 15px;
+    background: #241052;
+    border: 1px solid rgba(180, 150, 255, 0.12);
+}
+
+.perfil-informacao {
+    min-height: 65px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border-bottom: 1px solid rgba(180, 150, 255, 0.13);
+}
+
+.perfil-informacao:last-child {
+    border-bottom: none;
+}
+
+.perfil-informacao > span:first-child {
+    color: #b77aff;
+    font-size: 18px;
+}
+
+.perfil-informacao strong {
+    flex: 1;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.perfil-informacao p {
+    margin: 0;
+    color: #c5a8ff;
+    font-size: 13px;
+}
+
+.perfil-informacao > span:last-child {
+    color: #d2c4ef;
+    font-size: 24px;
+}
+
+/* MENU INFERIOR */
+
+.perfil-menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #08051f;
+    border-top: 1px solid rgba(160, 100, 255, 0.2);
+}
+
+.perfil-menu a {
+    color: #d7c9f5;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.perfil-menu .perfil-adicionar {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #7134b5;
+    color: white;
+    font-size: 28px;
+}
+
+.perfil-menu .perfil-ativo {
+    color: #b77aff;
+    font-weight: bold;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .perfil-container {
+        width: 94%;
+    }
+
+    .perfil-identificacao {
+        gap: 15px;
+        padding: 18px;
+    }
+
+    .perfil-foto {
+        width: 70px;
+        height: 70px;
+        font-size: 35px;
+    }
+
+    .perfil-dados h2 {
+        font-size: 16px;
+    }
+
+    .perfil-informacao {
+        gap: 8px;
+        padding: 0 10px;
+    }
+
+    .perfil-informacao strong,
+    .perfil-informacao p {
+        font-size: 11px;
+    }
+
+    .perfil-menu a {
+        font-size: 10px;
+    }
+}
+
+
+/* =================================
+   TELA 8 - SESSÃO DE ESTUDO
+================================= */
+
+.sessao-page {
+    min-height: 100vh;
+    margin: 0;
+    padding-bottom: 75px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background: linear-gradient(135deg, #09041f, #210b50, #35106f);
+}
+
+/* CABEÇALHO */
+
+.sessao-header {
+    height: 70px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #08051f;
+    border-bottom: 1px solid rgba(160, 100, 255, 0.2);
+}
+
+.sessao-header h2 {
+    font-size: 23px;
+}
+
+.sessao-header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 19px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.sessao-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* CARTÃO */
+
+.sessao-card {
+    flex: 1;
+    max-width: 600px;
+    padding: 30px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background: rgba(65, 35, 120, 0.65);
+    border: 1px solid rgba(180, 150, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* TÍTULO */
+
+.sessao-titulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.sessao-icone {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    background: #7134b5;
+    font-size: 25px;
+}
+
+.sessao-titulo h1 {
+    margin: 0 0 7px;
+    font-size: 23px;
+}
+
+.sessao-titulo p {
+    margin: 0;
+    color: #d0c0ee;
+    font-size: 12px;
+}
+
+/* FORMULÁRIO */
+
+.sessao-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sessao-form label {
+    margin-top: 5px;
+    color: #e5d7ff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.sessao-form input,
+.sessao-form select,
+.sessao-form textarea {
+    width: 100%;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 1px solid #7653a9;
+    border-radius: 9px;
+    outline: none;
+    background: #f8f5ff;
+    color: #32145c;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.sessao-form input:focus,
+.sessao-form select:focus,
+.sessao-form textarea:focus {
+    border-color: #c49aff;
+    box-shadow: 0 0 5px rgba(196, 154, 255, 0.4);
+}
+
+.sessao-form textarea {
+    resize: vertical;
+    line-height: 1.5;
+}
+
+/* CRONÔMETRO */
+
+.sessao-cronometro {
+    margin-top: 12px;
+    padding: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border-radius: 13px;
+    background: #1b0b43;
+    border: 1px solid rgba(180, 150, 255, 0.2);
+}
+
+.sessao-cronometro span {
+    color: #c49aff;
+    font-size: 25px;
+}
+
+.sessao-cronometro strong {
+    color: #ffffff;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+/* CONTROLES */
+
+.sessao-controles {
+    display: flex;
+    gap: 10px;
+}
+
+.sessao-controles button,
+.sessao-salvar {
+    flex: 1;
+    padding: 12px 8px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sessao-controles button:hover,
+.sessao-salvar:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.sessao-iniciar {
+    background: #7134b5;
+}
+
+.sessao-pausar {
+    background: #9870cf;
+}
+
+.sessao-encerrar {
+    background: #9b3e83;
+}
+
+/* SALVAR */
+
+.sessao-salvar {
+    margin-top: 10px;
+    padding: 15px;
+    background: linear-gradient(135deg, #843fc2, #4b1685);
+    font-size: 14px;
+}
+
+/* ILUSTRAÇÃO */
+
+.sessao-ilustracao {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sessao-ilustracao img {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* MENU INFERIOR */
+
+.sessao-menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #08051f;
+    border-top: 1px solid rgba(160, 100, 255, 0.2);
+}
+
+.sessao-menu a {
+    color: #d7c9f5;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 750px) {
+    .sessao-container {
+        flex-direction: column;
+        width: 94%;
+        gap: 20px;
+    }
+
+    .sessao-card {
+        width: 100%;
+        padding: 22px;
+    }
+
+    .sessao-ilustracao img {
+        max-width: 230px;
+    }
+
+    .sessao-controles {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 400px) {
+    .sessao-cronometro strong {
+        font-size: 25px;
+    }
+
+    .sessao-menu a {
+        font-size: 10px;
+    }
+}
+
+
+
+
