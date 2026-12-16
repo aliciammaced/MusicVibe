@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Atividade - MusicVibe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="nova-atividade-page">
+
+    <header class="cabecalho-atividade">
+        <div class="logo">MusicVibe</div>
+        <div class="acoes-cabecalho">
+            <span>🔔</span>
+            <span>👤</span>
+            <span>☰</span>
+        </div>
+    </header>
+
+    <main class="conteudo-nova-atividade">
+
+        <section class="formulario-atividade">
+
+            <h1>Nova Atividade</h1>
+            <p>Crie e organize suas tarefas de estudo.</p>
+
+            <form id="form-atividade">
+
+                <label for="titulo-atividade">Título da Atividade</label>
+                <input type="text" id="titulo-atividade"
+                    maxlength="100"
+                    placeholder="Ex: Estudar novos exercícios">
+
+                <label for="descricao-atividade">Descrição</label>
+                <textarea id="descricao-atividade"
+                    maxlength="500"
+                    placeholder="Descreva os objetivos desta atividade..."></textarea>
+
+                <label for="duracao-atividade">Duração prevista</label>
+                <input type="time" id="duracao-atividade" value="00:30">
+
+                <label for="data-atividade">Data e hora de início</label>
+                <input type="date" id="data-atividade">
+                <input type="time" id="hora-atividade">
+
+                <label for="categoria-atividade">Categoria da atividade</label>
+                <select id="categoria-atividade">
+                    <option value="Técnica">Técnica</option>
+                    <option value="Repertório">Repertório</option>
+                    <option value="Teoria musical">Teoria musical</option>
+                    <option value="Prática">Prática</option>
+                </select>
+
+                <label for="nova-categoria">Adicionar nova categoria</label>
+                <div>
+                    <input type="text" id="nova-categoria"
+                        placeholder="Ex: Leitura à primeira vista">
+                    <button type="button" id="adicionar-categoria">
+                        Adicionar
+                    </button>
+                </div>
+
+                <button type="submit">Criar Atividade</button>
+
+            </form>
+
+        </section>
+
+        <section class="ilustracao-atividade">
+    <img src="imagens/nova%20atividade.svg" alt="Ilustração de nova atividade">
+</section>
+        </section>
+
+    </main>
+
+    <nav class="navegacao-inferior">
+        <span>♫ Início</span>
+        <span>▣ Funcionalidades</span>
+        <span>ⓘ Sobre</span>
+        <span>♟ Redes Sociais</span>
+    </nav>
+    
+<script src="nova-atividade.js"></script>
+</body>
+</html>

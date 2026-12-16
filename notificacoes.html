@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações de Notificações - MusicVibe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho-notificacoes">
+        <div class="logo">logo</div>
+
+        <div class="acoes-cabecalho">
+            <span>♧</span>
+            <span>👤</span>
+            <span>☰</span>
+        </div>
+    </header>
+
+    <main class="pagina-notificacoes">
+
+        <section class="cartao-notificacoes">
+
+            <div class="titulo-notificacoes">
+                <span class="icone-notificacao">♟</span>
+
+                <div>
+                    <h1>Configurações de Notificações</h1>
+                    <p>Escolha quais lembretes e notificações você deseja receber.</p>
+                </div>
+            </div>
+
+            <h2>Tipos de notificações</h2>
+
+            <div class="lista-notificacoes">
+
+                <div class="item-notificacao">
+                    <div>
+                        <h3>Lembrete de prática</h3>
+                        <p>Receba lembretes para suas sessões de estudo e prática diária.</p>
+                    </div>
+                    <input type="checkbox" checked>
+                </div>
+
+                <div class="item-notificacao">
+                    <div>
+                        <h3>Meta concluída</h3>
+                        <p>Seja notificado quando você concluir suas metas.</p>
+                    </div>
+                    <input type="checkbox" checked>
+                </div>
+
+                <div class="item-notificacao">
+                    <div>
+                        <h3>Mensagens motivacionais</h3>
+                        <p>Receba mensagens para te inspirar e manter o foco.</p>
+                    </div>
+                    <input type="checkbox" checked>
+                </div>
+
+                <div class="item-notificacao">
+                    <div>
+                        <h3>Gamificação</h3>
+                        <p>Notificações sobre conquistas, pontos e recompensas.</p>
+                    </div>
+                    <input type="checkbox" checked>
+                </div>
+
+                <div class="item-notificacao">
+                    <div>
+                        <h3>Novos comentários do professor</h3>
+                        <p>Seja avisado quando seu professor comentar algo.</p>
+                    </div>
+                    <input type="checkbox" checked>
+                </div>
+
+                <div class="item-notificacao">
+                    <div>
+                        <h3>Eventos e agendamentos</h3>
+                        <p>Receba lembretes de compromissos e eventos importantes.</p>
+                    </div>
+                    <input type="checkbox">
+                </div>
+
+            </div>
+
+            <h2>Preferências</h2>
+
+            <div class="preferencias-notificacoes">
+
+                <div class="preferencia-item">
+                    <label for="horario-lembrete">
+                        Horário padrão para lembretes
+                    </label>
+
+                    <input type="time" id="horario-lembrete" value="08:00">
+                </div>
+
+                <div class="preferencia-item">
+                    <div>
+                        <label for="nao-perturbe">Não perturbe</label>
+                        <p>Silenciar notificações fora do horário escolhido.</p>
+                    </div>
+
+                    <input type="checkbox" id="nao-perturbe" checked>
+                </div>
+
+                <div class="horarios-silencio">
+
+                    <div>
+                        <label for="inicio-silencio">Início</label>
+                        <input type="time" id="inicio-silencio" value="22:00">
+                    </div>
+
+                    <div>
+                        <label for="fim-silencio">Término</label>
+                        <input type="time" id="fim-silencio" value="07:00">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button type="button" class="botao-salvar-notificacoes">
+                ▣ Salvar Alterações
+            </button>
+
+        </section>
+
+    </main>
+<script src="notificacoes.js"></script>
+</body>
+</html>

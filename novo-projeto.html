@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo Projeto - MusicVibe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="novo-projeto-page">
+
+    <header class="cabecalho-projeto">
+        <div class="logo">MusicVibe</div>
+        <div class="acoes-cabecalho">
+            <span>🔔</span>
+            <span>👤</span>
+            <span>☰</span>
+        </div>
+    </header>
+
+    <main class="conteudo-novo-projeto">
+
+        <section class="formulario-projeto">
+            <h1>Novo Projeto</h1>
+            <p>Crie um novo projeto para organizar seus estudos e atividades.</p>
+
+            <div class="informacao-projeto">
+                <strong>ⓘ Sobre esta tela</strong>
+                <p>Aqui você define apenas o contêiner principal do projeto. As atividades e tarefas serão adicionadas depois.</p>
+            </div>
+
+            <form id="form-projeto">
+                <label for="titulo-projeto">Título do Projeto</label>
+                <input type="text" id="titulo-projeto" maxlength="100"
+                    placeholder="Ex: Preparação para o Concerto de Inverno">
+
+                <label for="descricao-projeto">Descrição do Projeto</label>
+                <textarea id="descricao-projeto" maxlength="500"
+                    placeholder="Descreva o objetivo geral deste projeto, repertório principal, metas gerais e observações relevantes."></textarea>
+                    <p id="contador-caracteres">0/500 caracteres</p>
+
+                <div class="dica-projeto">
+                    💡 💡 <strong>Dica</strong>
+                    <p>Um bom projeto começa com um objetivo claro. Você poderá detalhar as atividades em seguida!</p>
+                </div>
+
+                <button type="submit" id="criar-projeto">Criar Projeto</button>
+                <button type="button" id="cancelar-projeto">Cancelar</button>
+            </form>
+        </section>
+
+       <section class="ilustracao-projeto">
+    <img src="imagens/estudo%20musical.png" alt="Ilustração de estudo musical">
+
+        </main>
+
+    <nav class="navegacao-inferior">
+        <span>♫ Início</span>
+        <span>▣ Projetos</span>
+        <span class="botao-adicionar">+</span>
+        <span>▦ Calendário</span>
+        <span>♟ Perfil</span>
+    </nav>
+
+<script src="novo-projeto.js"></script>
+</body>
+</html>

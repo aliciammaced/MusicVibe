@@ -57,13 +57,33 @@ botaoSalvar.addEventListener("click", function () {
     }
 
     const sessao = {
-        peca: peca,
-        fragmento: fragmento,
-        tempo: cronometro.textContent,
-        observacoes: observacoes
-    };
+    peca: peca,
+    fragmento: fragmento,
+    tempo: cronometro.textContent,
+    observacoes: observacoes,
+    data: new Date().toISOString()
+};
 
-    localStorage.setItem("ultimaSessao", JSON.stringify(sessao));
+    const historico = JSON.parse(localStorage.getItem("historicoSessoes")) || [];
+
+historico.push(sessao);
+
+localStorage.setItem("historicoSessoes", JSON.stringify(historico));
+localStorage.setItem("ultimaSessao", JSON.stringify(sessao));
 
     mensagemSessao.textContent = "Sessão salva com sucesso! 💜";
 });
+
+const areaUltimaSessao = document.getElementById("ultima-sessao");
+
+const ultimaSessao = JSON.parse(localStorage.getItem("ultimaSessao"));
+
+if (ultimaSessao) {
+    areaUltimaSessao.innerHTML = `
+        <h3>Última sessão salva</h3>
+        <p><strong>Peça musical:</strong> ${ultimaSessao.peca}</p>
+        <p><strong>Fragmento:</strong> ${ultimaSessao.fragmento}</p>
+        <p><strong>Tempo:</strong> ${ultimaSessao.tempo}</p>
+        <p><strong>Observações:</strong> ${ultimaSessao.observacoes}</p>
+    `;
+}

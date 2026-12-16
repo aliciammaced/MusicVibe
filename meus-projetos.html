@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Projetos - MusicVibe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="meus-projetos-page">
+
+    <header class="cabecalho-projetos">
+        <div class="logo">MusicVibe</div>
+
+        <div class="acoes-cabecalho">
+            <span>🔔</span>
+            <span>👤</span>
+            <span>☰</span>
+        </div>
+    </header>
+
+    <main class="conteudo-projetos">
+
+        <section class="titulo-projetos">
+            <div>
+                <h1>Meus Projetos</h1>
+                <p>Acompanhe e gerencie todos os seus projetos musicais.</p>
+            </div>
+
+            <a href="novo-projeto.html" class="botao-novo-projeto">
+                + Novo Projeto
+            </a>
+        </section>
+
+        <section class="busca-projetos">
+            <input type="search" id="busca-projeto"
+                placeholder="Buscar projetos...">
+        </section>
+
+        <section class="filtros-projetos">
+            <button class="filtro-projeto ativo" data-filtro="todos">Todos</button>
+            <button class="filtro-projeto" data-filtro="andamento">Em andamento</button>
+            <button class="filtro-projeto" data-filtro="concluidos">Concluídos</button>
+            <button class="filtro-projeto" data-filtro="arquivados">Arquivados</button>
+        </section>
+
+        <section id="lista-projetos" class="lista-projetos">
+            <!-- Os projetos serão exibidos aqui pelo JavaScript. -->
+        </section>
+
+    </main>
+
+    <nav class="navegacao-inferior">
+        <span>♫ Início</span>
+        <span>▣ Projetos</span>
+        <span>＋</span>
+        <span>▦ Calendário</span>
+        <span>♟ Perfil</span>
+    </nav>
+
+    <script src="meus-projetos.js"></script>
+
+</body>
+</html>

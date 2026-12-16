@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico de Sessões - MusicVibe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="historico-page">
+
+    <header class="cabecalho-historico">
+        <div class="logo">MusicVibe</div>
+
+        <div class="acoes-cabecalho">
+            <span>🔔</span>
+            <span>👤</span>
+            <span>☰</span>
+        </div>
+    </header>
+
+    <main class="pagina-historico">
+
+        <section class="titulo-historico">
+            <div>
+                <h1>Histórico de Sessões</h1>
+                <p>Acompanhe todas as suas sessões de estudo.</p>
+            </div>
+
+            <button class="botao-filtro">⚲</button>
+        </section>
+
+        <section class="filtros-historico">
+            <button class="filtro ativo">Todas</button>
+            <button class="filtro">Esta semana</button>
+            <button class="filtro">Este mês</button>
+            <button class="filtro" id="filtro-personalizado">Personalizado</button>
+        </section>
+
+        <div class="filtro-datas" id="filtro-datas" style="display: none;">
+    <label>
+        Data inicial:
+        <input type="date" id="data-inicial">
+    </label>
+
+    <label>
+        Data final:
+        <input type="date" id="data-final">
+    </label>
+
+    <button id="aplicar-periodo">Aplicar</button>
+</div>
+
+        <section class="lista-sessoes" id="lista-sessoes">
+
+            <article class="sessao-historico">
+                <div class="icone-musica">♫</div>
+                <div class="informacoes-sessao">
+                    <h2>Sonata ao Luar – 1º Mov.</h2>
+                    <p>Projeto: Preparação para o Concerto de Inverno</p>
+                </div>
+                <div class="data-sessao">
+                    <span>22/06/2026</span>
+                    <span>45:12</span>
+                </div>
+                <button class="botao-reproduzir">▶</button>
+                <button class="botao-opcoes">⋮</button>
+            </article>
+
+        </section>
+
+    </main>
+
+    <nav class="navegacao-inferior">
+        <span>♫ Início</span>
+        <span>▣ Projetos</span>
+        <span class="botao-adicionar">+</span>
+        <span>▦ Calendário</span>
+        <span>♟ Perfil</span>
+    </nav>
+
+<script src="historico-sessoes.js"></script>
+</body>
+</html>
