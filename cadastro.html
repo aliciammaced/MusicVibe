@@ -23,42 +23,45 @@
             <h1>Crie sua conta e comece
                 sua jornada musical!</h1>
 
-            <form>
+            
+<form id="form-cadastro">
 
-                <input type="text" placeholder="Nome completo">
+    <input type="text" id="nome" placeholder="Nome completo" required>
 
-                <input type="email" placeholder="E-mail">
+    <input type="email" id="email" placeholder="E-mail" required>
 
-                <input type="password" placeholder="Senha">
+    <input type="password" id="senha" placeholder="Senha" required>
 
-                <input type="password" placeholder="Confirmar senha">
+    <input type="password" id="confirmar-senha" placeholder="Confirmar senha" required>
 
-                <input type="date" aria-label="Data de nascimento">
+    <input type="date" id="nascimento" aria-label="Data de nascimento" required>
 
-                <p>Gênero</p>
+    <p>Gênero</p>
 
-                <div class="genero-opcoes">
-                    <label><input type="radio" name="genero" value="masculino"> Masculino</label>
-                    <label><input type="radio" name="genero" value="feminino"> Feminino</label>
-                    <label><input type="radio" name="genero" value="outro"> Outros</label>
-                </div>
+    <div class="genero-opcoes">
+        <label><input type="radio" name="genero" value="masculino" required> Masculino</label>
+        <label><input type="radio" name="genero" value="feminino"> Feminino</label>
+        <label><input type="radio" name="genero" value="outro"> Outros</label>
+    </div>
 
-                <button type="submit">Cadastrar-se</button>
+    <button type="submit">Cadastrar-se</button>
 
-                <button type="button">Entrar com Google</button>
+    <button type="button">Entrar com Google</button>
 
-            </form>
+</form>
+
 
         </section>
 
         <div class="cadastro-ilustracao">
-            <img src="imagens/guitarra.jpg"
-                 alt="Ilustração de uma guitarra">
+           <img src="imagens/guitarra.png"
+     alt="Ilustração de uma guitarra">
         </div>
 
     </div>
 
 </main>
 
+<script src="cadastro.js"></script>
 </body>
 </html>

@@ -2381,7 +2381,9 @@ body.login-page {
     cursor: pointer;
 }
 
-.navegacao-inferior .botao-adicionar {
+.navegacao-inferior .botao-adicionar,
+.calendario-menu .botao-adicionar,
+.redes-sociais-menu .botao-adicionar {
     background: #7024d6;
     width: 46px;
     height: 46px;
@@ -2393,7 +2395,9 @@ body.login-page {
     transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.navegacao-inferior .botao-adicionar:hover {
+ .navegacao-inferior .botao-adicionar,
+.calendario-menu .botao-adicionar,
+.redes-sociais-menu .botao-adicionar {
     background: #8b45ed;
     transform: scale(1.08);
 }
@@ -3587,4 +3591,308 @@ body.configuracoes-conta-page {
         width: 94%;
         margin: 25px auto;
     }
+}
+
+
+/* ===== TELA 17 - INÍCIO ===== */
+
+.inicio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 25px;
+    background: #08021d;
+    color: white;
+}
+
+.inicio-header h2 {
+    font-size: 20px;
+}
+
+.inicio-header-acoes {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 20px;
+}
+
+.inicio-conteudo {
+    min-height: 100vh;
+    padding: 25px;
+    padding-bottom: 110px;
+    color: white;
+    background: linear-gradient(160deg, #10052d, #21094d, #10052d);
+}
+
+.inicio-saudacao {
+    margin-bottom: 25px;
+}
+
+.inicio-saudacao h1 {
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.inicio-saudacao p {
+    font-size: 13px;
+    color: #d0c1e8;
+}
+
+.inicio-proxima-sessao,
+.inicio-meta,
+.inicio-tempo,
+.inicio-projetos,
+.inicio-nova-atividade {
+    background: rgba(65, 35, 120, 0.48);
+    border: 1px solid rgba(160, 110, 230, 0.15);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.inicio-proxima-sessao {
+    margin-bottom: 18px;
+}
+
+.inicio-proxima-sessao h3,
+.inicio-meta h3,
+.inicio-tempo h3,
+.inicio-projetos h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.inicio-proxima-sessao h2 {
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.inicio-proxima-sessao p,
+.inicio-meta p,
+.inicio-tempo p {
+    color: #c8b9df;
+    font-size: 12px;
+}
+
+.inicio-detalhes {
+    display: flex;
+    gap: 20px;
+    margin: 15px 0;
+    color: #d5c5f5;
+    font-size: 12px;
+}
+
+.inicio-proxima-sessao button {
+    display: block;
+    margin-left: auto;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 20px;
+    color: white;
+    background: linear-gradient(90deg, #7625d9, #a13df0);
+    cursor: pointer;
+}
+
+.inicio-estatisticas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.inicio-meta strong,
+.inicio-tempo strong {
+    display: block;
+    font-size: 25px;
+    margin: 12px 0 4px;
+}
+
+.inicio-meta strong {
+    text-align: center;
+}
+
+.inicio-meta p {
+    text-align: center;
+}
+
+.inicio-barra {
+    height: 7px;
+    margin: 15px 0;
+    border-radius: 10px;
+    background: #302052;
+}
+
+.inicio-barra div {
+    width: 60%;
+    height: 100%;
+    border-radius: 10px;
+    background: #a13df0;
+}
+
+.inicio-meta a,
+.inicio-titulo-secao a {
+    color: #c58aff;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.inicio-grafico {
+    height: 65px;
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    gap: 8px;
+    margin-top: 12px;
+    color: #a13df0;
+    font-size: 35px;
+}
+
+.inicio-dias {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    color: #c8b9df;
+}
+
+.inicio-projetos {
+    margin-bottom: 18px;
+}
+
+.inicio-titulo-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.inicio-lista-projetos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.inicio-projeto {
+    min-width: 0;
+    padding: 8px;
+    border-radius: 10px;
+    background: rgba(25, 10, 65, 0.7);
+}
+
+.inicio-projeto-imagem {
+    height: 65px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    background: linear-gradient(135deg, #54218a, #17082f);
+}
+
+.inicio-projeto h4 {
+    font-size: 10px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.inicio-projeto span {
+    display: inline-block;
+    padding: 4px 7px;
+    border-radius: 10px;
+    background: #59249a;
+    font-size: 8px;
+}
+
+.inicio-ver-projetos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px dashed #8051b7;
+}
+
+.inicio-ver-projetos strong {
+    font-size: 30px;
+    color: #bd7aff;
+}
+
+.inicio-ver-projetos p {
+    font-size: 10px;
+}
+
+.inicio-nova-atividade {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.inicio-nova-atividade > span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #7026d1;
+    font-size: 25px;
+}
+
+.inicio-nova-atividade h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.inicio-nova-atividade p {
+    font-size: 11px;
+    color: #c8b9df;
+}
+
+.inicio-menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #08021d;
+    color: white;
+    font-size: 11px;
+    z-index: 10;
+}
+
+.inicio-botao-mais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #852ce5;
+    font-size: 30px;
+}
+
+.inicio-marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.inicio-marca h2 {
+    margin: 0;
+}
+
+.calendario-voltar {
+    color: #ffffff;
+    font-size: 28px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.calendario-voltar:hover {
+    background: rgba(255, 255, 255, 0.15);
 }

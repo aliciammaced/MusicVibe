@@ -25,8 +25,8 @@
         <section class="calendario-card">
 
             <div class="calendario-titulo">
-                <div class="calendario-icone">▦</div>
-
+    <a href="inicio.html" class="calendario-voltar">←</a>
+    <div class="calendario-icone">▦</div>
                 <div>
                     <h1>Meu Calendário</h1>
                     <p>Acompanhe seus estudos, metas e sessões.</p>
@@ -107,12 +107,7 @@
 
 <div class="atividades-conteudo">
 
-    <div class="atividades-lista">
-
-        <div class="atividade-item">
-            <span class="atividade-ponto roxo"></span>
-            <div class="atividade-icone">♫</div>
-            <div class="atividade-info">
+    <div class="atividades-lista" id="atividades-lista">
                 <small>14:00</small>
                 <strong>Prática de Escalas</strong>
                 <p>Técnica • 30 min</p>
@@ -183,18 +178,22 @@
 
 
 
-            <button class="nova-atividade">+ Nova Atividade</button>
+            <button class="nova-atividade" onclick="window.location.href='nova-atividade.html'">
+    + Nova Atividade
+</button>
 
         </section>
 
     </main>
 
-    <nav class="calendario-menu">
-        <a href="index.html">♫ Início</a>
-        <a href="#">▦ Funcionalidades</a>
-        <a href="sobre.html">ⓘ Sobre</a>
-        <a href="#">♧ Redes Sociais</a>
-    </nav>
+   <nav class="calendario-menu">
+    <a href="inicio.html">♫ Início</a>
+    <a href="meus-projetos.html">▦ Projetos</a>
+    <a href="nova-atividade.html" class="botao-adicionar">＋</a>
+    <a href="sobre.html">ⓘ Sobre</a>
+    <a href="redes-sociais.html">♧ Redes Sociais</a>
+</nav>
 
+<script src="calendario.js"></script>
 </body>
 </html>

@@ -35,9 +35,9 @@ formularioProjeto.addEventListener("submit", function (event) {
 
     alert("Projeto criado com sucesso! 💜");
 
-    formularioProjeto.reset();
-    contadorCaracteres.textContent = "0/500 caracteres";
+window.location.href = "meus-projetos.html";
 });
+
 
 const botaoCancelar = document.getElementById("cancelar-projeto");
 
